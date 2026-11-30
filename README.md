@@ -18,9 +18,8 @@ I build the full chain behind AI systems: **data pipelines → ML models → LLM
 Right now I'm going deep on **agentic engineering**: coding-agent harnesses, context & memory management, knowledge graphs and multi-agent orchestration.
 
 ```yaml
-focus:    [LLM agents, MLOps, data engineering, RL environments for LLMs]
+focus:    [LLM agents, Cloud, MLOps, data engineering, RL environments for LLMs]
 agents:   [Claude Code, Codex CLI, MCP, LangChain, n8n]
-learning: ai-lab  # 12-week public roadmap, week 1/12
 ```
 
 ---

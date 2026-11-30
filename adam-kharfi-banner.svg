@@ -263,7 +263,7 @@
         font-size="13" font-weight="400" letter-spacing="8"
         fill="#a78bfa" text-anchor="middle" opacity="0.85"
         filter="url(#textGlow)">
-✦  DATA ENGINEER  ✦
+✦  DATA &amp; AI ENGINEER  ✦
     <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
   </text>
 

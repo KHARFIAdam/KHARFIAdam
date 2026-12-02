@@ -8,6 +8,9 @@
 <!-- ══════════════════════ TYPING ANIMATION ══════════════════════ -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=640&lines=Data+%26+AI+Engineer+%F0%9F%9A%80;Building+LLM+agents+that+ship+%F0%9F%A4%96;Pipelines+%E2%86%92+Models+%E2%86%92+Agents+%F0%9F%AA%90;Measure+everything+%F0%9F%93%8F)](https://git.io/typing-svg)
 
+<!-- WakaTime: total coding time (replace YOUR-WAKATIME-ID with the ID from your WakaTime profile) 
+<a href="https://wakatime.com/@YOUR-WAKATIME-ID"><img src="https://wakatime.com/badge/user/YOUR-WAKATIME-ID.svg" alt="Total time coded"/></a>-->
+
 </div>
 
 <br/>
@@ -87,7 +90,17 @@ A public, hands-on, 12-week journey from AI-assistant user to agent engineer. Ev
 
 </div>
 
----
+<!---
+
+## &nbsp;📊 Skills & coding activity
+
+<div align="center">
+  <img src="data-engineer-skills.svg" width="90%" alt="Core skills: Python, SQL, AI tools and agents, cloud pipelines, orchestration, MLOps"/>
+</div>
+
+<br/>
+
+--->
 
 ## &nbsp;Connect with me
 
